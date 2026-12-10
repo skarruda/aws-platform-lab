@@ -1,0 +1,4 @@
+github_repo  = "your-github-user/aws-platform-lab"
+budget_email = "you@example.com"
+# region             = "ca-central-1"
+# monthly_budget_usd = 10
